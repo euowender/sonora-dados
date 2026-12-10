@@ -1,0 +1,2941 @@
+{
+  "meta": {
+    "title": "Vendas diárias — 365 dias",
+    "scale": "C major pentatonic",
+    "base_midi": 60,
+    "note_seconds": 0.22,
+    "generated_by": "sonora-dados"
+  },
+  "points": [
+    {
+      "day": 1,
+      "value": 218.85,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.89
+    },
+    {
+      "day": 2,
+      "value": 242.77,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.91
+    },
+    {
+      "day": 3,
+      "value": 250.83,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.89
+    },
+    {
+      "day": 4,
+      "value": 244.18,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.34
+    },
+    {
+      "day": 5,
+      "value": 214.98,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.25
+    },
+    {
+      "day": 6,
+      "value": 190.28,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": -1.17
+    },
+    {
+      "day": 7,
+      "value": 211.36,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.57
+    },
+    {
+      "day": 8,
+      "value": 229.07,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.18
+    },
+    {
+      "day": 9,
+      "value": 251.54,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.04
+    },
+    {
+      "day": 10,
+      "value": 259.36,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.16
+    },
+    {
+      "day": 11,
+      "value": 352.43,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": true,
+      "z": 12.77
+    },
+    {
+      "day": 12,
+      "value": 226.57,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.26
+    },
+    {
+      "day": 13,
+      "value": 205.99,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.82
+    },
+    {
+      "day": 14,
+      "value": 205.4,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.09
+    },
+    {
+      "day": 15,
+      "value": 218.69,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.99
+    },
+    {
+      "day": 16,
+      "value": 236.47,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -1.16
+    },
+    {
+      "day": 17,
+      "value": 250.07,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.1
+    },
+    {
+      "day": 18,
+      "value": 241.63,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 1.04
+    },
+    {
+      "day": 19,
+      "value": 205.55,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.17
+    },
+    {
+      "day": 20,
+      "value": 187.84,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": -0.28
+    },
+    {
+      "day": 21,
+      "value": 197.3,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": 0.13
+    },
+    {
+      "day": 22,
+      "value": 202.64,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": -1.86
+    },
+    {
+      "day": 23,
+      "value": 233.41,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.91
+    },
+    {
+      "day": 24,
+      "value": 245.42,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.49
+    },
+    {
+      "day": 25,
+      "value": 233.95,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.4
+    },
+    {
+      "day": 26,
+      "value": 201.77,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": -0.37
+    },
+    {
+      "day": 27,
+      "value": 192.96,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": 0.68
+    },
+    {
+      "day": 28,
+      "value": 199.08,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": 0.45
+    },
+    {
+      "day": 29,
+      "value": 227.23,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.13
+    },
+    {
+      "day": 30,
+      "value": 236.13,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.94
+    },
+    {
+      "day": 31,
+      "value": 257.24,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.67
+    },
+    {
+      "day": 32,
+      "value": 227.69,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -1.26
+    },
+    {
+      "day": 33,
+      "value": 78.37,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": true,
+      "z": -15.73
+    },
+    {
+      "day": 34,
+      "value": 199.66,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": 0.21
+    },
+    {
+      "day": 35,
+      "value": 204.33,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.17
+    },
+    {
+      "day": 36,
+      "value": 241.97,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 1.67
+    },
+    {
+      "day": 37,
+      "value": 263.2,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 1.38
+    },
+    {
+      "day": 38,
+      "value": 254.15,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.96
+    },
+    {
+      "day": 39,
+      "value": 255.71,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 1.31
+    },
+    {
+      "day": 40,
+      "value": 216.36,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.46
+    },
+    {
+      "day": 41,
+      "value": 207.87,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.57
+    },
+    {
+      "day": 42,
+      "value": 210.57,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.11
+    },
+    {
+      "day": 43,
+      "value": 234.35,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.35
+    },
+    {
+      "day": 44,
+      "value": 260.25,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.8
+    },
+    {
+      "day": 45,
+      "value": 262.4,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.33
+    },
+    {
+      "day": 46,
+      "value": 243.05,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.1
+    },
+    {
+      "day": 47,
+      "value": 219.25,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": 0.21
+    },
+    {
+      "day": 48,
+      "value": 200.92,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": -0.07
+    },
+    {
+      "day": 49,
+      "value": 195.85,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": -1.34
+    },
+    {
+      "day": 50,
+      "value": 215.65,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -1.52
+    },
+    {
+      "day": 51,
+      "value": 238.47,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -1.58
+    },
+    {
+      "day": 52,
+      "value": 250.96,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.85
+    },
+    {
+      "day": 53,
+      "value": 229.56,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -1.41
+    },
+    {
+      "day": 54,
+      "value": 226.13,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.62
+    },
+    {
+      "day": 55,
+      "value": 186.36,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": -1.52
+    },
+    {
+      "day": 56,
+      "value": 190.56,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": -1.51
+    },
+    {
+      "day": 57,
+      "value": 228.8,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.4
+    },
+    {
+      "day": 58,
+      "value": 257.65,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.74
+    },
+    {
+      "day": 59,
+      "value": 257.72,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.4
+    },
+    {
+      "day": 60,
+      "value": 247.38,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.32
+    },
+    {
+      "day": 61,
+      "value": 230.06,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.0
+    },
+    {
+      "day": 62,
+      "value": 205.01,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.04
+    },
+    {
+      "day": 63,
+      "value": 201.95,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": -1.17
+    },
+    {
+      "day": 64,
+      "value": 232.96,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.47
+    },
+    {
+      "day": 65,
+      "value": 268.47,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.94
+    },
+    {
+      "day": 66,
+      "value": 256.11,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -1.72
+    },
+    {
+      "day": 67,
+      "value": 253.81,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.14
+    },
+    {
+      "day": 68,
+      "value": 231.88,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.34
+    },
+    {
+      "day": 69,
+      "value": 212.36,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.07
+    },
+    {
+      "day": 70,
+      "value": 225.83,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.85
+    },
+    {
+      "day": 71,
+      "value": 245.91,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.66
+    },
+    {
+      "day": 72,
+      "value": 280.67,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 1.99
+    },
+    {
+      "day": 73,
+      "value": 271.1,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.15
+    },
+    {
+      "day": 74,
+      "value": 340.68,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": true,
+      "z": 10.09
+    },
+    {
+      "day": 75,
+      "value": 218.76,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -1.07
+    },
+    {
+      "day": 76,
+      "value": 199.55,
+      "midi": 62,
+      "freq": 293.66,
+      "anomaly": false,
+      "z": -0.77
+    },
+    {
+      "day": 77,
+      "value": 217.33,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": 1.19
+    },
+    {
+      "day": 78,
+      "value": 225.26,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -0.39
+    },
+    {
+      "day": 79,
+      "value": 249.49,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.22
+    },
+    {
+      "day": 80,
+      "value": 260.08,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.31
+    },
+    {
+      "day": 81,
+      "value": 232.1,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -1.11
+    },
+    {
+      "day": 82,
+      "value": 210.57,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.64
+    },
+    {
+      "day": 83,
+      "value": 182.79,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": -1.92
+    },
+    {
+      "day": 84,
+      "value": 194.44,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": false,
+      "z": -1.38
+    },
+    {
+      "day": 85,
+      "value": 221.07,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.81
+    },
+    {
+      "day": 86,
+      "value": 251.86,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.01
+    },
+    {
+      "day": 87,
+      "value": 264.89,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.63
+    },
+    {
+      "day": 88,
+      "value": 241.78,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.5
+    },
+    {
+      "day": 89,
+      "value": 221.71,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.07
+    },
+    {
+      "day": 90,
+      "value": 207.99,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": 0.3
+    },
+    {
+      "day": 91,
+      "value": 222.99,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.08
+    },
+    {
+      "day": 92,
+      "value": 245.61,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.79
+    },
+    {
+      "day": 93,
+      "value": 264.71,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.27
+    },
+    {
+      "day": 94,
+      "value": 261.83,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -1.57
+    },
+    {
+      "day": 95,
+      "value": 263.73,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.6
+    },
+    {
+      "day": 96,
+      "value": 236.66,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.43
+    },
+    {
+      "day": 97,
+      "value": 229.31,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.51
+    },
+    {
+      "day": 98,
+      "value": 225.27,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.27
+    },
+    {
+      "day": 99,
+      "value": 263.21,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 2.09
+    },
+    {
+      "day": 100,
+      "value": 266.35,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.31
+    },
+    {
+      "day": 101,
+      "value": 286.7,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 1.44
+    },
+    {
+      "day": 102,
+      "value": 258.68,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.01
+    },
+    {
+      "day": 103,
+      "value": 227.96,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -0.48
+    },
+    {
+      "day": 104,
+      "value": 206.28,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.9
+    },
+    {
+      "day": 105,
+      "value": 217.7,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.16
+    },
+    {
+      "day": 106,
+      "value": 250.29,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 1.38
+    },
+    {
+      "day": 107,
+      "value": 265.42,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.55
+    },
+    {
+      "day": 108,
+      "value": 268.0,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.08
+    },
+    {
+      "day": 109,
+      "value": 226.7,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -2.83
+    },
+    {
+      "day": 110,
+      "value": 225.73,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.62
+    },
+    {
+      "day": 111,
+      "value": 87.97,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": true,
+      "z": -13.8
+    },
+    {
+      "day": 112,
+      "value": 204.18,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -1.09
+    },
+    {
+      "day": 113,
+      "value": 225.2,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -1.11
+    },
+    {
+      "day": 114,
+      "value": 252.27,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.67
+    },
+    {
+      "day": 115,
+      "value": 272.11,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.34
+    },
+    {
+      "day": 116,
+      "value": 235.75,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -1.17
+    },
+    {
+      "day": 117,
+      "value": 217.88,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.61
+    },
+    {
+      "day": 118,
+      "value": 218.78,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": 1.76
+    },
+    {
+      "day": 119,
+      "value": 211.71,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.42
+    },
+    {
+      "day": 120,
+      "value": 236.43,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.33
+    },
+    {
+      "day": 121,
+      "value": 264.27,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.16
+    },
+    {
+      "day": 122,
+      "value": 261.23,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -1.5
+    },
+    {
+      "day": 123,
+      "value": 259.94,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.62
+    },
+    {
+      "day": 124,
+      "value": 226.19,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -1.0
+    },
+    {
+      "day": 125,
+      "value": 229.54,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 1.32
+    },
+    {
+      "day": 126,
+      "value": 229.29,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.32
+    },
+    {
+      "day": 127,
+      "value": 270.46,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 2.57
+    },
+    {
+      "day": 128,
+      "value": 276.94,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.35
+    },
+    {
+      "day": 129,
+      "value": 291.21,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 1.17
+    },
+    {
+      "day": 130,
+      "value": 254.45,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -1.4
+    },
+    {
+      "day": 131,
+      "value": 238.93,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.24
+    },
+    {
+      "day": 132,
+      "value": 226.3,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.34
+    },
+    {
+      "day": 133,
+      "value": 241.71,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 1.47
+    },
+    {
+      "day": 134,
+      "value": 234.56,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -2.1
+    },
+    {
+      "day": 135,
+      "value": 276.02,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.53
+    },
+    {
+      "day": 136,
+      "value": 276.33,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.25
+    },
+    {
+      "day": 137,
+      "value": 266.82,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.83
+    },
+    {
+      "day": 138,
+      "value": 234.14,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.25
+    },
+    {
+      "day": 139,
+      "value": 212.08,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -0.6
+    },
+    {
+      "day": 140,
+      "value": 211.52,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -1.17
+    },
+    {
+      "day": 141,
+      "value": 337.59,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": true,
+      "z": 11.4
+    },
+    {
+      "day": 142,
+      "value": 259.32,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.7
+    },
+    {
+      "day": 143,
+      "value": 261.38,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -1.29
+    },
+    {
+      "day": 144,
+      "value": 264.11,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 1.1
+    },
+    {
+      "day": 145,
+      "value": 219.37,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -1.27
+    },
+    {
+      "day": 146,
+      "value": 212.7,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.07
+    },
+    {
+      "day": 147,
+      "value": 204.41,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -1.99
+    },
+    {
+      "day": 148,
+      "value": 237.42,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.96
+    },
+    {
+      "day": 149,
+      "value": 266.55,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.29
+    },
+    {
+      "day": 150,
+      "value": 278.63,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.26
+    },
+    {
+      "day": 151,
+      "value": 270.73,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.0
+    },
+    {
+      "day": 152,
+      "value": 236.76,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.0
+    },
+    {
+      "day": 153,
+      "value": 215.19,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -1.05
+    },
+    {
+      "day": 154,
+      "value": 235.19,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.48
+    },
+    {
+      "day": 155,
+      "value": 259.29,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.29
+    },
+    {
+      "day": 156,
+      "value": 282.38,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.27
+    },
+    {
+      "day": 157,
+      "value": 279.29,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -1.01
+    },
+    {
+      "day": 158,
+      "value": 279.42,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 1.02
+    },
+    {
+      "day": 159,
+      "value": 246.94,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.27
+    },
+    {
+      "day": 160,
+      "value": 236.43,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.99
+    },
+    {
+      "day": 161,
+      "value": 245.76,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 1.19
+    },
+    {
+      "day": 162,
+      "value": 261.29,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.53
+    },
+    {
+      "day": 163,
+      "value": 279.22,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.15
+    },
+    {
+      "day": 164,
+      "value": 210.46,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": true,
+      "z": -8.51
+    },
+    {
+      "day": 165,
+      "value": 265.7,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.11
+    },
+    {
+      "day": 166,
+      "value": 235.18,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.44
+    },
+    {
+      "day": 167,
+      "value": 221.4,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.27
+    },
+    {
+      "day": 168,
+      "value": 235.96,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 1.32
+    },
+    {
+      "day": 169,
+      "value": 245.31,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.1
+    },
+    {
+      "day": 170,
+      "value": 269.03,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.02
+    },
+    {
+      "day": 171,
+      "value": 278.8,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.34
+    },
+    {
+      "day": 172,
+      "value": 249.32,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -1.24
+    },
+    {
+      "day": 173,
+      "value": 215.05,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -2.25
+    },
+    {
+      "day": 174,
+      "value": 216.29,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.22
+    },
+    {
+      "day": 175,
+      "value": 221.76,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -0.23
+    },
+    {
+      "day": 176,
+      "value": 237.98,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.86
+    },
+    {
+      "day": 177,
+      "value": 273.11,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.54
+    },
+    {
+      "day": 178,
+      "value": 278.14,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.15
+    },
+    {
+      "day": 179,
+      "value": 252.16,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -1.2
+    },
+    {
+      "day": 180,
+      "value": 360.36,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": true,
+      "z": 14.24
+    },
+    {
+      "day": 181,
+      "value": 223.53,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.17
+    },
+    {
+      "day": 182,
+      "value": 220.9,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -1.36
+    },
+    {
+      "day": 183,
+      "value": 260.45,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.7
+    },
+    {
+      "day": 184,
+      "value": 280.35,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.09
+    },
+    {
+      "day": 185,
+      "value": 281.89,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -1.01
+    },
+    {
+      "day": 186,
+      "value": 278.29,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.59
+    },
+    {
+      "day": 187,
+      "value": 254.75,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.72
+    },
+    {
+      "day": 188,
+      "value": 231.69,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.07
+    },
+    {
+      "day": 189,
+      "value": 245.1,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.76
+    },
+    {
+      "day": 190,
+      "value": 271.65,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.33
+    },
+    {
+      "day": 191,
+      "value": 279.05,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.51
+    },
+    {
+      "day": 192,
+      "value": 292.16,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.18
+    },
+    {
+      "day": 193,
+      "value": 272.61,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.26
+    },
+    {
+      "day": 194,
+      "value": 264.79,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 1.88
+    },
+    {
+      "day": 195,
+      "value": 214.8,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -1.96
+    },
+    {
+      "day": 196,
+      "value": 238.77,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.38
+    },
+    {
+      "day": 197,
+      "value": 151.11,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": true,
+      "z": -12.24
+    },
+    {
+      "day": 198,
+      "value": 272.48,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.35
+    },
+    {
+      "day": 199,
+      "value": 292.27,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 1.63
+    },
+    {
+      "day": 200,
+      "value": 260.47,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.07
+    },
+    {
+      "day": 201,
+      "value": 253.12,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 2.17
+    },
+    {
+      "day": 202,
+      "value": 215.83,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": false,
+      "z": -0.2
+    },
+    {
+      "day": 203,
+      "value": 227.33,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": 0.35
+    },
+    {
+      "day": 204,
+      "value": 242.67,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.58
+    },
+    {
+      "day": 205,
+      "value": 263.58,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -1.0
+    },
+    {
+      "day": 206,
+      "value": 276.04,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.5
+    },
+    {
+      "day": 207,
+      "value": 259.54,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.49
+    },
+    {
+      "day": 208,
+      "value": 240.85,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.3
+    },
+    {
+      "day": 209,
+      "value": 209.23,
+      "midi": 64,
+      "freq": 329.63,
+      "anomaly": false,
+      "z": -1.62
+    },
+    {
+      "day": 210,
+      "value": 249.67,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 2.27
+    },
+    {
+      "day": 211,
+      "value": 256.46,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.26
+    },
+    {
+      "day": 212,
+      "value": 295.89,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 1.89
+    },
+    {
+      "day": 213,
+      "value": 281.47,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -1.38
+    },
+    {
+      "day": 214,
+      "value": 278.71,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.22
+    },
+    {
+      "day": 215,
+      "value": 279.12,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 3.03
+    },
+    {
+      "day": 216,
+      "value": 233.1,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.36
+    },
+    {
+      "day": 217,
+      "value": 234.54,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.97
+    },
+    {
+      "day": 218,
+      "value": 264.63,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.0
+    },
+    {
+      "day": 219,
+      "value": 294.86,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.81
+    },
+    {
+      "day": 220,
+      "value": 301.78,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.89
+    },
+    {
+      "day": 221,
+      "value": 290.73,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 1.53
+    },
+    {
+      "day": 222,
+      "value": 253.01,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.12
+    },
+    {
+      "day": 223,
+      "value": 225.72,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -1.2
+    },
+    {
+      "day": 224,
+      "value": 238.84,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.46
+    },
+    {
+      "day": 225,
+      "value": 272.32,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.01
+    },
+    {
+      "day": 226,
+      "value": 286.12,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 0.04
+    },
+    {
+      "day": 227,
+      "value": 270.24,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -2.75
+    },
+    {
+      "day": 228,
+      "value": 268.66,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.78
+    },
+    {
+      "day": 229,
+      "value": 254.2,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 1.03
+    },
+    {
+      "day": 230,
+      "value": 243.5,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 1.72
+    },
+    {
+      "day": 231,
+      "value": 235.34,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.2
+    },
+    {
+      "day": 232,
+      "value": 254.54,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.28
+    },
+    {
+      "day": 233,
+      "value": 263.78,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -1.76
+    },
+    {
+      "day": 234,
+      "value": 396.18,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": true,
+      "z": 12.92
+    },
+    {
+      "day": 235,
+      "value": 265.13,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.52
+    },
+    {
+      "day": 236,
+      "value": 245.52,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.39
+    },
+    {
+      "day": 237,
+      "value": 232.39,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.81
+    },
+    {
+      "day": 238,
+      "value": 231.07,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.34
+    },
+    {
+      "day": 239,
+      "value": 249.56,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.71
+    },
+    {
+      "day": 240,
+      "value": 276.61,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.64
+    },
+    {
+      "day": 241,
+      "value": 281.24,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -1.56
+    },
+    {
+      "day": 242,
+      "value": 282.76,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 1.15
+    },
+    {
+      "day": 243,
+      "value": 236.98,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -2.22
+    },
+    {
+      "day": 244,
+      "value": 239.65,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.02
+    },
+    {
+      "day": 245,
+      "value": 253.06,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.74
+    },
+    {
+      "day": 246,
+      "value": 284.94,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 1.84
+    },
+    {
+      "day": 247,
+      "value": 296.25,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.41
+    },
+    {
+      "day": 248,
+      "value": 309.71,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.98
+    },
+    {
+      "day": 249,
+      "value": 283.54,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": -0.32
+    },
+    {
+      "day": 250,
+      "value": 256.23,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.52
+    },
+    {
+      "day": 251,
+      "value": 240.97,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.35
+    },
+    {
+      "day": 252,
+      "value": 262.94,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 1.6
+    },
+    {
+      "day": 253,
+      "value": 279.19,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.97
+    },
+    {
+      "day": 254,
+      "value": 295.4,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.31
+    },
+    {
+      "day": 255,
+      "value": 321.74,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": false,
+      "z": 2.58
+    },
+    {
+      "day": 256,
+      "value": 277.79,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.59
+    },
+    {
+      "day": 257,
+      "value": 256.81,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.03
+    },
+    {
+      "day": 258,
+      "value": 237.36,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.32
+    },
+    {
+      "day": 259,
+      "value": 236.9,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.97
+    },
+    {
+      "day": 260,
+      "value": 277.72,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 1.52
+    },
+    {
+      "day": 261,
+      "value": 292.08,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.78
+    },
+    {
+      "day": 262,
+      "value": 273.57,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -2.19
+    },
+    {
+      "day": 263,
+      "value": 266.16,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -1.12
+    },
+    {
+      "day": 264,
+      "value": 248.67,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.19
+    },
+    {
+      "day": 265,
+      "value": 236.98,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.59
+    },
+    {
+      "day": 266,
+      "value": 226.36,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -1.57
+    },
+    {
+      "day": 267,
+      "value": 242.4,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -2.22
+    },
+    {
+      "day": 268,
+      "value": 268.82,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -1.86
+    },
+    {
+      "day": 269,
+      "value": 290.9,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": -0.13
+    },
+    {
+      "day": 270,
+      "value": 277.66,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.4
+    },
+    {
+      "day": 271,
+      "value": 259.21,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 1.07
+    },
+    {
+      "day": 272,
+      "value": 237.4,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": 0.29
+    },
+    {
+      "day": 273,
+      "value": 241.34,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.19
+    },
+    {
+      "day": 274,
+      "value": 258.83,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -1.08
+    },
+    {
+      "day": 275,
+      "value": 301.28,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 1.13
+    },
+    {
+      "day": 276,
+      "value": 308.42,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.92
+    },
+    {
+      "day": 277,
+      "value": 212.97,
+      "midi": 67,
+      "freq": 392.0,
+      "anomaly": true,
+      "z": -8.3
+    },
+    {
+      "day": 278,
+      "value": 273.98,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.81
+    },
+    {
+      "day": 279,
+      "value": 251.16,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 1.08
+    },
+    {
+      "day": 280,
+      "value": 268.63,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 2.21
+    },
+    {
+      "day": 281,
+      "value": 277.97,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.79
+    },
+    {
+      "day": 282,
+      "value": 294.62,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -0.11
+    },
+    {
+      "day": 283,
+      "value": 299.77,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -0.21
+    },
+    {
+      "day": 284,
+      "value": 282.48,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.29
+    },
+    {
+      "day": 285,
+      "value": 243.72,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -1.82
+    },
+    {
+      "day": 286,
+      "value": 245.25,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": 0.56
+    },
+    {
+      "day": 287,
+      "value": 249.51,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.54
+    },
+    {
+      "day": 288,
+      "value": 264.69,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.2
+    },
+    {
+      "day": 289,
+      "value": 282.14,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.64
+    },
+    {
+      "day": 290,
+      "value": 294.86,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.2
+    },
+    {
+      "day": 291,
+      "value": 289.42,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 1.49
+    },
+    {
+      "day": 292,
+      "value": 251.03,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.09
+    },
+    {
+      "day": 293,
+      "value": 231.26,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.55
+    },
+    {
+      "day": 294,
+      "value": 236.17,
+      "midi": 72,
+      "freq": 523.25,
+      "anomaly": false,
+      "z": -0.76
+    },
+    {
+      "day": 295,
+      "value": 262.85,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.18
+    },
+    {
+      "day": 296,
+      "value": 276.21,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -1.42
+    },
+    {
+      "day": 297,
+      "value": 292.14,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -0.63
+    },
+    {
+      "day": 298,
+      "value": 280.22,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.34
+    },
+    {
+      "day": 299,
+      "value": 272.18,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.93
+    },
+    {
+      "day": 300,
+      "value": 251.99,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 1.29
+    },
+    {
+      "day": 301,
+      "value": 260.38,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.82
+    },
+    {
+      "day": 302,
+      "value": 270.56,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -1.22
+    },
+    {
+      "day": 303,
+      "value": 305.68,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.29
+    },
+    {
+      "day": 304,
+      "value": 298.6,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -1.61
+    },
+    {
+      "day": 305,
+      "value": 296.8,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.21
+    },
+    {
+      "day": 306,
+      "value": 274.76,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.55
+    },
+    {
+      "day": 307,
+      "value": 251.16,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.29
+    },
+    {
+      "day": 308,
+      "value": 279.31,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 2.23
+    },
+    {
+      "day": 309,
+      "value": 289.92,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 0.98
+    },
+    {
+      "day": 310,
+      "value": 291.8,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": -1.54
+    },
+    {
+      "day": 311,
+      "value": 316.18,
+      "midi": 93,
+      "freq": 1760.0,
+      "anomaly": false,
+      "z": 0.61
+    },
+    {
+      "day": 312,
+      "value": 292.3,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -0.35
+    },
+    {
+      "day": 313,
+      "value": 269.9,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.11
+    },
+    {
+      "day": 314,
+      "value": 256.84,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.53
+    },
+    {
+      "day": 315,
+      "value": 259.83,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.1
+    },
+    {
+      "day": 316,
+      "value": 260.39,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -2.34
+    },
+    {
+      "day": 317,
+      "value": 287.43,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": -1.73
+    },
+    {
+      "day": 318,
+      "value": 306.47,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": -0.36
+    },
+    {
+      "day": 319,
+      "value": 293.92,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.34
+    },
+    {
+      "day": 320,
+      "value": 273.07,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.13
+    },
+    {
+      "day": 321,
+      "value": 256.07,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 1.1
+    },
+    {
+      "day": 322,
+      "value": 229.93,
+      "midi": 69,
+      "freq": 440.0,
+      "anomaly": false,
+      "z": -2.95
+    },
+    {
+      "day": 323,
+      "value": 274.17,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.35
+    },
+    {
+      "day": 324,
+      "value": 274.76,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -3.19
+    },
+    {
+      "day": 325,
+      "value": 309.02,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.08
+    },
+    {
+      "day": 326,
+      "value": 284.02,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": -1.12
+    },
+    {
+      "day": 327,
+      "value": 249.97,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -2.12
+    },
+    {
+      "day": 328,
+      "value": 261.76,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 1.28
+    },
+    {
+      "day": 329,
+      "value": 258.23,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.24
+    },
+    {
+      "day": 330,
+      "value": 374.0,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": true,
+      "z": 10.95
+    },
+    {
+      "day": 331,
+      "value": 303.64,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": -0.03
+    },
+    {
+      "day": 332,
+      "value": 303.11,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": -0.99
+    },
+    {
+      "day": 333,
+      "value": 296.87,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.21
+    },
+    {
+      "day": 334,
+      "value": 269.95,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.56
+    },
+    {
+      "day": 335,
+      "value": 271.24,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 1.86
+    },
+    {
+      "day": 336,
+      "value": 255.68,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -1.15
+    },
+    {
+      "day": 337,
+      "value": 292.53,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.83
+    },
+    {
+      "day": 338,
+      "value": 327.01,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": false,
+      "z": 2.33
+    },
+    {
+      "day": 339,
+      "value": 311.47,
+      "midi": 93,
+      "freq": 1760.0,
+      "anomaly": false,
+      "z": -0.85
+    },
+    {
+      "day": 340,
+      "value": 304.36,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.57
+    },
+    {
+      "day": 341,
+      "value": 279.33,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": 0.63
+    },
+    {
+      "day": 342,
+      "value": 256.0,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": -0.46
+    },
+    {
+      "day": 343,
+      "value": 270.73,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.91
+    },
+    {
+      "day": 344,
+      "value": 286.58,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 0.24
+    },
+    {
+      "day": 345,
+      "value": 298.34,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -1.09
+    },
+    {
+      "day": 346,
+      "value": 323.49,
+      "midi": 96,
+      "freq": 2093.0,
+      "anomaly": false,
+      "z": 1.22
+    },
+    {
+      "day": 347,
+      "value": 298.68,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": 0.52
+    },
+    {
+      "day": 348,
+      "value": 264.91,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": -0.55
+    },
+    {
+      "day": 349,
+      "value": 244.37,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.54
+    },
+    {
+      "day": 350,
+      "value": 247.22,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.99
+    },
+    {
+      "day": 351,
+      "value": 284.19,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 0.96
+    },
+    {
+      "day": 352,
+      "value": 294.39,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -0.64
+    },
+    {
+      "day": 353,
+      "value": 304.39,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": -0.43
+    },
+    {
+      "day": 354,
+      "value": 182.87,
+      "midi": 60,
+      "freq": 261.63,
+      "anomaly": true,
+      "z": -12.55
+    },
+    {
+      "day": 355,
+      "value": 266.99,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": 0.23
+    },
+    {
+      "day": 356,
+      "value": 247.01,
+      "midi": 74,
+      "freq": 587.33,
+      "anomaly": false,
+      "z": -0.42
+    },
+    {
+      "day": 357,
+      "value": 260.87,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.4
+    },
+    {
+      "day": 358,
+      "value": 276.92,
+      "midi": 84,
+      "freq": 1046.5,
+      "anomaly": false,
+      "z": -0.61
+    },
+    {
+      "day": 359,
+      "value": 308.9,
+      "midi": 91,
+      "freq": 1567.98,
+      "anomaly": false,
+      "z": 0.7
+    },
+    {
+      "day": 360,
+      "value": 315.22,
+      "midi": 93,
+      "freq": 1760.0,
+      "anomaly": false,
+      "z": 0.46
+    },
+    {
+      "day": 361,
+      "value": 296.02,
+      "midi": 88,
+      "freq": 1318.51,
+      "anomaly": false,
+      "z": -0.03
+    },
+    {
+      "day": 362,
+      "value": 268.03,
+      "midi": 81,
+      "freq": 880.0,
+      "anomaly": false,
+      "z": -0.33
+    },
+    {
+      "day": 363,
+      "value": 254.41,
+      "midi": 76,
+      "freq": 659.26,
+      "anomaly": false,
+      "z": 0.05
+    },
+    {
+      "day": 364,
+      "value": 263.4,
+      "midi": 79,
+      "freq": 783.99,
+      "anomaly": false,
+      "z": 0.29
+    },
+    {
+      "day": 365,
+      "value": 285.08,
+      "midi": 86,
+      "freq": 1174.66,
+      "anomaly": false,
+      "z": 0.27
+    }
+  ],
+  "stats": {
+    "total": 365,
+    "anomalies_planted": 12,
+    "anomalies_detected": 12,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "value_min": 78.37,
+    "value_max": 396.18
+  }
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sonora-dados — ouça a série de dados</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <div>
+        <h1>sonora-dados</h1>
+        <p class="tagline">Dados que se ouvem — cada valor vira uma nota, anomalias soam dissonantes.</p>
+      </div>
+    </div>
+    <div class="chips" id="statChips"></div>
+  </header>
+
+  <section class="roll-card">
+    <div class="roll-head">
+      <div>
+        <h2 id="seriesTitle">Carregando série…</h2>
+        <p class="roll-sub" id="seriesSub"></p>
+      </div>
+      <div class="legend">
+        <span class="legend-item"><i class="dot dot-note"></i> nota</span>
+        <span class="legend-item"><i class="dot dot-anomaly"></i> anomalia</span>
+        <span class="live-badge" id="liveBadge" hidden><i></i> TOCANDO</span>
+      </div>
+    </div>
+    <div class="roll-wrap">
+      <canvas id="roll"></canvas>
+    </div>
+    <div class="transport">
+      <button id="playBtn" class="play-btn" aria-label="Tocar ou pausar">
+        <svg id="playIcon" viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        <svg id="pauseIcon" viewBox="0 0 24 24" width="30" height="30" hidden><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>
+      </button>
+      <div class="progress-col">
+        <div class="progress" id="progress"><div class="progress-fill" id="progressFill"></div><div class="progress-knob" id="progressKnob"></div></div>
+        <div class="progress-labels"><span id="dayLabel">Dia 0 de 365</span><span id="timeLabel">0:00 / 0:00</span></div>
+      </div>
+      <div class="speed-group" role="group" aria-label="Velocidade">
+        <button class="speed-btn" data-speed="0.5">0.5x</button>
+        <button class="speed-btn active" data-speed="1">1x</button>
+        <button class="speed-btn" data-speed="2">2x</button>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="highlightToggle" checked>
+        <span class="toggle-track"><span class="toggle-thumb"></span></span>
+        Destacar anomalias
+      </label>
+    </div>
+    <div class="wav-row" id="wavRow" hidden>
+      <span>Áudio gerado pelo motor (WAV):</span>
+      <audio id="wavPlayer" controls preload="none" src="data/sonora.wav"></audio>
+    </div>
+  </section>
+
+  <section class="bottom-grid">
+    <article class="panel now-panel">
+      <h3>Nota atual</h3>
+      <div class="now-main">
+        <div class="now-note" id="nowNote">—</div>
+        <div class="now-fields">
+          <div><label>Dia</label><strong id="nowDay">—</strong></div>
+          <div><label>Valor</label><strong id="nowValue">—</strong></div>
+          <div><label>Frequência</label><strong id="nowFreq">—</strong></div>
+          <div><label>z-score</label><strong id="nowZ">—</strong></div>
+        </div>
+      </div>
+      <span class="status-badge" id="nowStatus">aguardando reprodução</span>
+      <p class="now-hint">Clique em qualquer ponto do piano-roll ou numa anomalia da lista para pular direto para aquela nota.</p>
+    </article>
+
+    <article class="panel anomalies-panel">
+      <div class="panel-head">
+        <h3>Anomalias detectadas</h3>
+        <span class="panel-count" id="anomalyCount"></span>
+      </div>
+      <div class="anomaly-list" id="anomalyList"></div>
+    </article>
+
+    <article class="panel stats-panel">
+      <h3>Desempenho da detecção</h3>
+      <div class="metric"><span>Precisão</span><div class="metric-bar"><i id="barPrecision"></i></div><strong id="valPrecision">—</strong></div>
+      <div class="metric"><span>Recall</span><div class="metric-bar"><i id="barRecall"></i></div><strong id="valRecall">—</strong></div>
+      <div class="metric"><span>F1</span><div class="metric-bar"><i id="barF1"></i></div><strong id="valF1">—</strong></div>
+      <dl class="stat-list">
+        <div><dt>Anomalias plantadas</dt><dd id="statPlanted">—</dd></div>
+        <div><dt>Anomalias detectadas</dt><dd id="statDetected">—</dd></div>
+        <div><dt>Faixa de valores</dt><dd id="statRange">—</dd></div>
+        <div><dt>Escala musical</dt><dd id="statScale">—</dd></div>
+      </dl>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <span>Motor de sonificação em Python · síntese no navegador com WebAudio · anomalias com segunda voz dissonante (trítono)</span>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
